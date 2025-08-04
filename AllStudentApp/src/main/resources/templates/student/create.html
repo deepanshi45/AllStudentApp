@@ -1,0 +1,17 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Create Student</title>
+</head>
+<body>
+<div class="container">
+  <h2>Add New Student</h2>
+  <form th:action="@{/students/save}" th:object="${student}" method="post">
+    <input type="text" th:field="*{name}" placeholder="Name"/><br/>
+    <input type="email" th:field="*{email}" placeholder="Email"/><br/>
+    <input type="text" th:field="*{course}" placeholder="Course"/><br/>
+    <button type="submit">Save</button>
+  </form>
+</div>
+</body>
+</html>
+
